@@ -1,2 +1,11 @@
-# synent-task1-titaniccleaning-maysamalsakhen
-Titanic dataset cleaning and preprocessing project using Python and Pandas.
+# Titanic Data Cleaning - Task 1
+
+## Problem Statement
+The goal of this project is to clean and preprocess the Titanic dataset to make it suitable for data analysis and machine learning tasks.
+
+## Dataset Description
+The dataset contains information about passengers on the Titanic, including:
+- Passenger details
+- Survival status
+- Ticket information
+- Demographic data
